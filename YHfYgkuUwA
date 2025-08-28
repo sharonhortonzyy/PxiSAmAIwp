@@ -1,0 +1,9 @@
+import random
+
+list_of_colors = ["red", "blue", "green", "yellow", "pink"]
+
+def random_color():
+    return random.choice(list_of_colors)
+
+for _ in range(10):
+    print(random_color())
